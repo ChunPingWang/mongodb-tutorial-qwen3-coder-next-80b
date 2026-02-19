@@ -1,0 +1,13 @@
+spring:
+  data:
+    mongodb:
+      host: localhost
+      port: 27017
+      database: m18_data_migration
+
+server:
+  port: 8098
+
+logging:
+  level:
+    com.course.mongodb: DEBUG

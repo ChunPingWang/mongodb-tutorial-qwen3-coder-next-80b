@@ -1,0 +1,9 @@
+spring:
+  data:
+    mongodb:
+      host: localhost
+      port: 27017
+      database: m01_rdb_vs_nosql
+
+server:
+  port: 8081

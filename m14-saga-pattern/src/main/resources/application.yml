@@ -1,0 +1,13 @@
+spring:
+  data:
+    mongodb:
+      host: localhost
+      port: 27017
+      database: m14_saga_pattern
+
+server:
+  port: 8094
+
+logging:
+  level:
+    com.course.mongodb: DEBUG

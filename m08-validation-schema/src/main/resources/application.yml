@@ -1,0 +1,13 @@
+spring:
+  data:
+    mongodb:
+      host: localhost
+      port: 27017
+      database: m08_validation_schema
+
+server:
+  port: 8088
+
+logging:
+  level:
+    com.course.mongodb: DEBUG

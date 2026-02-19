@@ -1,0 +1,13 @@
+spring:
+  data:
+    mongodb:
+      host: localhost
+      port: 27017
+      database: m13_cqrs_read_model
+
+server:
+  port: 8093
+
+logging:
+  level:
+    com.course.mongodb: DEBUG

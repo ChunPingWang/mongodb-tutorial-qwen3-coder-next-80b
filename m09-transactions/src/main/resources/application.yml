@@ -1,0 +1,13 @@
+spring:
+  data:
+    mongodb:
+      host: localhost
+      port: 27017
+      database: m09_transactions
+
+server:
+  port: 8089
+
+logging:
+  level:
+    com.course.mongodb: DEBUG

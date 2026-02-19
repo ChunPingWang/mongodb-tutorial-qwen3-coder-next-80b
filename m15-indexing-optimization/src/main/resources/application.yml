@@ -1,0 +1,13 @@
+spring:
+  data:
+    mongodb:
+      host: localhost
+      port: 27017
+      database: m15_indexing_optimization
+
+server:
+  port: 8095
+
+logging:
+  level:
+    com.course.mongodb: DEBUG
