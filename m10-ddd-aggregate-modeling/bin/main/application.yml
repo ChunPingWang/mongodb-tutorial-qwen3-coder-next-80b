@@ -1,0 +1,13 @@
+spring:
+  data:
+    mongodb:
+      host: localhost
+      port: 27017
+      database: m10_ddd_aggregate_modeling
+
+server:
+  port: 8090
+
+logging:
+  level:
+    com.course.mongodb: DEBUG
